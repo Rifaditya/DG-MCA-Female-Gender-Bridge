@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package com.dasik.mcagenderbridge.mixin;
 
 import net.conczin.mca.client.render.VillagerRenderState;
